@@ -6,3 +6,4 @@
 
 .documentary-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.documentary-gallery figure{margin:0;height:190px;position:relative;overflow:hidden;background:#dfe3e2}.documentary-gallery img{transition:transform .7s;filter:saturate(.85)}.documentary-gallery figure:hover img{transform:scale(1.04)}.documentary-gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:22px 12px 11px;background:linear-gradient(transparent,rgba(12,25,32,.82));color:#fff;font-size:8px;letter-spacing:.09em;font-weight:700}
 @media(max-width:760px){.documentary-gallery{grid-template-columns:repeat(2,1fr);gap:9px}.documentary-gallery figure{height:155px}}
+.privacy-note{font-size:10px;line-height:1.65;color:#526368;background:rgba(255,255,255,.55);border-left:2px solid var(--orange);padding:11px 13px;margin:-8px 0 0}
