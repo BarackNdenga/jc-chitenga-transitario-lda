@@ -1,0 +1,6 @@
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp index.html style.css app.js dist/ && cp -R public dist/ && cp public/manus-routes.json dist/manus-routes.json && cp public/robots.txt public/_headers dist/"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"

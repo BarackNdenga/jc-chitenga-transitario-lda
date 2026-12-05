@@ -17,3 +17,13 @@ Les corrections de contenu, traductions et améliorations accessibles sont les b
 ## Soutien / Suporte / Support
 
 Pour une demande de modification ou d’assistance, transmettre le nom du fichier concerné, une description claire du résultat attendu et, si possible, une capture d’écran. Les informations de contact de l’entreprise pourront être ajoutées dès qu’un email/téléphone officiel sera communiqué. Aucune assistance ou soumission de devis n’est automatisée par cette version statique.
+
+## Netlify
+
+### Publicar pela interface Netlify
+Descompacte `jcchitenga-netlify-ready.zip` e carregue a pasta extraída em **Netlify → Add new site → Deploy manually** (ou carregue o conteúdo dela na área de deploy manual). O `index.html` deve ficar na raiz do material publicado.
+
+### Publicar ligando o repositório Git
+Ligue o repositório à Netlify. A configuração `netlify.toml` já declara o comando de build e a pasta de publicação `dist`. A compilação copia os ficheiros estáticos e as fotografias; não requer dependências de frontend.
+
+O formulário abre uma mensagem pré-preenchida na aplicação de email ou WhatsApp do visitante; o site não guarda os dados nem envia automaticamente sem confirmação. Configure o domínio próprio e os metadados sociais absolutos só depois de confirmar o domínio público.
