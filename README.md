@@ -1,6 +1,6 @@
 # JC CHITENGA TRANSITÁRIO, LDA — Site institutionnel
 
-Site vitrine responsive en portugais, français et anglais. HTML, CSS et JavaScript sans framework ni dépendances de compilation. Les visuels de flotte proviennent du PDF fourni par le client.
+Site vitrine responsive en portugais, français et anglais. Le portugais est la langue par défaut. HTML, CSS et JavaScript sans framework ni dépendances de compilation. Les visuels de flotte proviennent du PDF fourni par le client.
 
 ## Démarrage / Arranque / Getting started
 
@@ -8,22 +8,24 @@ Le projet est servi en aperçu sur le port 3000. Pour le lancer manuellement : `
 
 ## Contenu / Conteúdo / Content
 
-Le sélecteur de langue propose PT, FR et EN. Les préférences sont mémorisées localement. Le formulaire de devis valide les champs et prépare un résumé à copier; il ne transmet pas de données à un serveur. Aucun numéro de téléphone ni email de contact n’était présent dans les documents reçus, donc le site ne les invente pas.
+Le sélecteur de langue propose PT, FR et EN. La couverture présente les 21 provinces d’Angola ainsi que les sept pays de la région, et identifie explicitement les transports interprovinciaux. Le formulaire permet de choisir une province ou un pays en origine et en destination. Il prépare une demande dans l’application email ou WhatsApp du visiteur; aucune donnée n’est stockée ni envoyée sans confirmation. Les coordonnées affichées sont celles communiquées par l’entreprise.
 
 ## Contribution / Contribuição / Contributing
 
-Les corrections de contenu, traductions et améliorations accessibles sont les bienvenues. Garder le site sans dépendances inutiles, vérifier les trois langues et respecter `prefers-reduced-motion`. Pour ajouter des photos, placer les fichiers optimisés dans `public/images/` puis référencer un chemin local dans le HTML. Actualiser `TODO.md` si les exigences changent.
+Les corrections de contenu, traductions et améliorations accessibles sont les bienvenues. Garder le site sans dépendances inutiles, vérifier les trois langues et respecter `prefers-reduced-motion`. Pour ajouter des photos, placer les fichiers optimisés dans `public/images/` puis référencer un chemin local dans le HTML. La liste des provinces est conservée dans `index.html` et réutilisée par le formulaire via `app.js`; synchroniser ces deux usages lors d’une éventuelle mise à jour administrative. Actualiser `TODO.md` et `requirements.md` si les exigences changent.
 
 ## Soutien / Suporte / Support
 
-Pour une demande de modification ou d’assistance, transmettre le nom du fichier concerné, une description claire du résultat attendu et, si possible, une capture d’écran. Les informations de contact de l’entreprise pourront être ajoutées dès qu’un email/téléphone officiel sera communiqué. Aucune assistance ou soumission de devis n’est automatisée par cette version statique.
+Pour une demande de modification ou d’assistance, transmettre le nom du fichier concerné, une description claire du résultat attendu et, si possible, une capture d’écran. Les coordonnées officielles disponibles sur le site sont `info@jcchitengatransitario.com`, `info@jcchitengatransitariolda.com` et `+244 921 935 688`. Aucune assistance ni soumission de devis n’est automatisée par cette version statique.
 
 ## Netlify
 
-### Publicar pela interface Netlify
-Descompacte `jcchitenga-netlify-ready.zip` e carregue a pasta extraída em **Netlify → Add new site → Deploy manually** (ou carregue o conteúdo dela na área de deploy manual). O `index.html` deve ficar na raiz do material publicado.
+### Publier via l’interface Netlify
 
-### Publicar ligando o repositório Git
-Ligue o repositório à Netlify. A configuração `netlify.toml` já declara o comando de build e a pasta de publicação `dist`. A compilação copia os ficheiros estáticos e as fotografias; não requer dependências de frontend.
+Décompresser `jcchitenga-netlify-ready.zip` puis charger le contenu extrait dans **Netlify → Add new site → Deploy manually**. Le fichier `index.html` doit rester à la racine du contenu publié.
 
-O formulário abre uma mensagem pré-preenchida na aplicação de email ou WhatsApp do visitante; o site não guarda os dados nem envia automaticamente sem confirmação. Configure o domínio próprio e os metadados sociais absolutos só depois de confirmar o domínio público.
+### Publier en reliant le dépôt Git
+
+Lier le dépôt à Netlify. La configuration `netlify.toml` déclare déjà la commande de build et le dossier de publication `dist`. La compilation copie les fichiers statiques et les photographies; aucune dépendance frontend n’est requise.
+
+Le formulaire ouvre une demande préremplie dans l’application email ou WhatsApp du visiteur; le site ne stocke pas ses données et ne transmet aucun message sans confirmation. Configurez un domaine personnalisé et des métadonnées sociales absolues uniquement après avoir confirmé le domaine public.
