@@ -169,3 +169,43 @@ body{font-size:16px;line-height:1.65}
  .fieldwork-photo{aspect-ratio:4/3}
 }
 @media(prefers-reduced-motion:reduce){.fieldwork-photo img{transition:none!important}.fieldwork-gallery figure:hover img{transform:none}}
+
+
+/* Motion-design system: entrances, section rhythm, responsive micro-interactions. */
+.header{transition:height .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,background-color .35s ease}
+body.is-scrolled .header{height:72px;box-shadow:0 8px 28px rgba(18,36,90,.1);background:rgba(246,246,243,.97);backdrop-filter:blur(10px)}
+body.is-scrolled .brand-symbol{transition:width .35s,height .35s}body.is-scrolled .brand-symbol{width:36px;height:36px}
+.nav a.is-active:after{transform:scaleX(1)}
+.motion-target{opacity:0;transform:translate3d(0,26px,0);transition:opacity .78s cubic-bezier(.2,.7,.2,1),transform .78s cubic-bezier(.2,.7,.2,1);transition-delay:var(--motion-delay,0ms);will-change:opacity,transform}
+.motion-target.motion-in{opacity:1;transform:translate3d(0,0,0)}
+.section-heading.motion-target{transform:translate3d(0,30px,0)}
+.section-heading.motion-target.motion-in{transform:translate3d(0,0,0)}
+.service-item.motion-target,.invest-points article.motion-target,.fleet-gallery figure.motion-target,.documentary-gallery figure.motion-target,.operations-gallery figure.motion-target,.fieldwork-gallery figure.motion-target{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),background-color .25s ease,border-color .25s ease}
+.service-item:hover,.invest-points article:hover{transform:translateY(-3px)}
+.fleet-gallery figure,.documentary-gallery figure,.operations-gallery figure,.fieldwork-gallery figure{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.fleet-gallery figure:hover,.documentary-gallery figure:hover,.operations-gallery figure:hover,.fieldwork-gallery figure:hover{transform:translateY(-5px);box-shadow:0 18px 35px rgba(18,36,90,.13)}
+.fleet-gallery img,.documentary-gallery img,.operations-photo img,.fieldwork-photo img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+.fleet-gallery figure:hover img,.documentary-gallery figure:hover img,.operations-gallery figure:hover img,.fieldwork-gallery figure:hover img{transform:scale(1.025);filter:saturate(1.04)}
+.button,.round-arrow,.text-link,.under-link{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,color .25s ease,background-color .25s ease}
+.button:hover{transform:translateY(-3px)}
+.text-link:hover,.under-link:hover{transform:translateX(4px)}
+.hero-photo{transform-origin:center}
+.hero-photo:hover{filter:drop-shadow(0 30px 50px rgba(3,12,35,.3))}
+.section-kicker span:first-child{display:inline-block;transition:transform .35s ease,color .35s ease}
+.section-kicker:hover span:first-child{transform:translateX(4px);color:var(--deep)}
+.province-tags li,.country-tags span{transition:transform .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.province-tags li:hover{transform:translateY(-2px);background:#fff;border-color:var(--orange)}
+.address-card{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease}
+.address-card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(18,36,90,.16)}
+.quote-form input,.quote-form select,.quote-form textarea{transition:border-color .25s ease,box-shadow .25s ease,background-color .25s ease}
+.quote-form label:focus-within>span{color:var(--orange);transition:color .2s ease}
+.mail-float,.whatsapp-float{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
+@media(max-width:760px){body.is-scrolled .header{height:64px}.motion-target{transition-duration:.6s}.fleet-gallery figure:hover,.documentary-gallery figure:hover,.operations-gallery figure:hover,.fieldwork-gallery figure:hover{transform:none;box-shadow:none}}
+@media(prefers-reduced-motion:reduce){
+ body.is-scrolled .header{height:82px;backdrop-filter:none}
+ @media(max-width:760px){body.is-scrolled .header{height:68px}}
+ .motion-target,.motion-target.motion-in,.section-heading.motion-target,.section-heading.motion-target.motion-in{opacity:1;transform:none;transition:none;will-change:auto}
+ .service-item:hover,.invest-points article:hover,.fleet-gallery figure:hover,.documentary-gallery figure:hover,.operations-gallery figure:hover,.fieldwork-gallery figure:hover,.address-card:hover,.button:hover,.text-link:hover,.under-link:hover,.province-tags li:hover{transform:none;box-shadow:none}
+ .fleet-gallery img,.documentary-gallery img,.operations-photo img,.fieldwork-photo img{transition:none!important}
+ .fleet-gallery figure:hover img,.documentary-gallery figure:hover img,.operations-gallery figure:hover img,.fieldwork-gallery figure:hover img{transform:none}
+}

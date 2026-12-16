@@ -21,3 +21,18 @@ if(!motionOff){
  const metricObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;const el=entry.target;metricObserver.unobserve(el);const end=Number(el.dataset.count)||0,start=performance.now(),duration=1150;function tick(now){const t=Math.min(1,(now-start)/duration);el.textContent=String(Math.round(end*(1-Math.pow(1-t,3))));if(t<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)}),{threshold:.5});
  document.querySelectorAll('[data-count]').forEach(el=>metricObserver.observe(el));
 }
+
+
+// Site-wide motion choreography: section entrances, active navigation and scroll state.
+if(!motionOff){
+ const motionTargets=document.querySelectorAll('.section-heading,.intro-grid > *, .service-item,.corridor-image,.corridor-copy,.fleet-gallery figure,.documentary-gallery figure,.operations-gallery figure,.fieldwork-gallery figure,.invest-top,.invest-points article,.about-photo,.about-content,.quote-head,.quote-form,.contact-left,.address-card,.footer');
+ motionTargets.forEach((el,i)=>{el.classList.add('motion-target');el.style.setProperty('--motion-delay',`${(i%4)*90}ms`)});
+ const motionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;entry.target.classList.add('motion-in');motionObserver.unobserve(entry.target)}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});
+ motionTargets.forEach(el=>motionObserver.observe(el));
+ const sections=[...document.querySelectorAll('main section[id]')],navLinks=[...document.querySelectorAll('.nav a[href^="#"]')];
+ const activeObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;navLinks.forEach(link=>{const active=link.hash===`#${entry.target.id}`;link.classList.toggle('is-active',active);if(active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')})}),{rootMargin:'-25% 0px -65% 0px',threshold:0});
+ sections.forEach(section=>activeObserver.observe(section));
+}
+let scrollStateFrame=false;
+function updateMotionState(){if(scrollStateFrame)return;scrollStateFrame=true;requestAnimationFrame(()=>{document.body.classList.toggle('is-scrolled',window.scrollY>36);scrollStateFrame=false})}
+window.addEventListener('scroll',updateMotionState,{passive:true});updateMotionState();
