@@ -94,3 +94,78 @@
 @media(max-width:1020px){.operations-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
 @media(max-width:760px){.operations-gallery{gap:19px 12px}.operations-photo{aspect-ratio:4/5}.operations-gallery figcaption{padding-top:11px;margin-top:10px}.operations-gallery figcaption strong{font-size:9px}.operations-gallery figcaption span{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.operations-gallery figure,.operations-photo img{transition:none!important}.operations-gallery figure:hover .operations-photo img{transform:none}}
+
+/* Type scale tuned for readability across desktop and mobile. */
+body{font-size:16px;line-height:1.65}
+.ticker{font-size:12px;letter-spacing:.09em}
+.nav a{font-size:14px}
+.lang-wrap select{font-size:14px}
+.button{font-size:14px}
+.eyebrow,.section-kicker{font-size:11px;letter-spacing:.12em}
+.hero-copy{font-size:17px;line-height:1.75}
+.hero-foot{font-size:10px}
+.hero-photo-caption{font-size:12px}
+.hero-photo-caption b{font-size:15px}
+.stat strong{font-size:36px}
+.stat>span{font-size:14px;line-height:1.45}
+.intro-text p,.section-heading>p,.corridor-copy>p,.invest-grid p,.about-content>p,.quote-head>p,.contact-left>p{font-size:16px;line-height:1.8}
+.service-item h3{font-size:22px}
+.service-item p{font-size:15px;line-height:1.75}
+.service-item small{font-size:11px;line-height:1.6}
+.country-tags span{font-size:12px;padding:9px 11px}
+.corridor-foot{font-size:12px}
+.fleet-gallery figcaption{font-size:12px;padding:17px 20px}
+.fleet-gallery figcaption span{font-size:11px}
+.fleet-note p{font-size:14px;line-height:1.65}
+.invest-points h3{font-size:18px}
+.invest-points p{font-size:14px;line-height:1.75}
+.about-photo span{font-size:11px}
+.legal-card span{font-size:11px}
+.legal-card b{font-size:19px}
+.quote-form{gap:24px}
+.quote-form label>span{font-size:12px}
+.quote-form input,.quote-form select,.quote-form textarea{font-size:16px;padding:13px 0}
+.form-note,.privacy-note{font-size:13px;line-height:1.65}
+.contact-ways a{font-size:14px}
+.footer>span,.back-top{font-size:11px}
+.documentary-gallery figcaption{font-size:10px}
+.province-coverage p{font-size:14px}
+.province-tags li{font-size:12px;padding:7px 10px}
+.operations-gallery figcaption strong,.fieldwork-gallery figcaption strong{font-size:11px;line-height:1.5}
+.operations-gallery figcaption span,.fieldwork-gallery figcaption span{font-size:14px;line-height:1.6}
+.fieldwork{background:#f2f3ef}
+.fieldwork-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+.fieldwork-gallery figure{margin:0;min-width:0}
+.fieldwork-photo{aspect-ratio:4/3;background:#dfe3e2;overflow:hidden;border-radius:2px}
+.fieldwork-photo img{width:100%;height:100%;object-fit:contain;transition:transform .55s ease}
+.fieldwork-gallery figure:hover img{transform:scale(1.025)}
+.fieldwork-gallery figcaption{display:flex;flex-direction:column;gap:6px;padding:13px 1px 0;border-top:1px solid var(--line);margin-top:12px}
+.fieldwork-gallery figcaption strong{font:700 11px var(--display);letter-spacing:.07em;color:var(--ink)}
+.fieldwork-gallery figcaption span{font-size:14px;line-height:1.55;color:var(--muted)}
+@media(max-width:1020px){.fieldwork-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
+@media(max-width:760px){
+ body{font-size:16px}
+ .nav a{font-size:16px}
+ .lang-wrap select{font-size:14px}
+ .hero-copy{font-size:16px}
+ .stat>span{font-size:13px}
+ .intro-text p,.section-heading>p,.corridor-copy>p,.invest-grid p,.about-content>p,.quote-head>p,.contact-left>p{font-size:15px}
+ .service-item h3{font-size:19px}
+ .service-item p{font-size:14px}
+ .service-item small{font-size:10px}
+ .country-tags span{font-size:11px}
+ .invest-points h3{font-size:16px}
+ .invest-points p{font-size:13px}
+ .quote-form label>span{font-size:11px}
+ .contact-ways a{font-size:14px}
+ .footer>span,.back-top{font-size:10px}
+ .province-tags li{font-size:12px}
+ .operations-gallery,.fieldwork-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 13px}
+ .operations-gallery figcaption span,.fieldwork-gallery figcaption span{font-size:13px}
+ .fieldwork-photo{aspect-ratio:4/3}
+}
+@media(max-width:410px){
+ .operations-gallery,.fieldwork-gallery{grid-template-columns:1fr}
+ .fieldwork-photo{aspect-ratio:4/3}
+}
+@media(prefers-reduced-motion:reduce){.fieldwork-photo img{transition:none!important}.fieldwork-gallery figure:hover img{transform:none}}
